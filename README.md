@@ -1,36 +1,49 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Hades: design, code, automation, products. Two cats with glowing eyes sit on a planet under the stars." width="100%">
+</p>
+
 # Hi there! I'm Hades 👋
 
-<div align="center">
-  
-## 🎯 At the intersection of Design, Code, Automation, and Entrepreneurship
+I design interfaces, write the code behind them and automate the routine with n8n. Most of my products are made for people and shops in Kyrgyzstan. **I build in public:** I learn something new and put it straight into a real project.
 
-</div>
+## 🚀 Products
 
-I build visual interfaces, write functional code, set up n8n automations, and develop product-led projects. 
-**Building in public:** I am actively learning, consistently upgrading my stack, and immediately applying new knowledge to real-world use cases. I firmly believe that the best products are born at the intersection of technology and business logic.
+| Project | What it does |
+| :--- | :--- |
+| **[Zakup.KG](https://github.com/Zakup-KG/Zakup.KG)** | Shops order goods from suppliers: catalog, orders, delivery, deferred payment. [See the mockups](https://zakup-kg.github.io/Zakup.KG/)<br><sub>Flutter, PocketBase, JavaScript</sub> |
+| **[ZSklad](https://github.com/Zakup-KG/ZSklad)** | Stock and checkout for shops, connected to Zakup.KG. [Try the demo](https://zakup-kg.github.io/ZSklad/demo/)<br><sub>PocketBase, JavaScript</sub> |
+| **[Bereke](https://github.com/Hades-db/Bereke)** | Smartphone installments: catalog, ID check, scoring, payment schedule. [Try the demo](https://hades-db.github.io/Bereke/)<br><sub>FastAPI, SQLAlchemy, JavaScript</sub> |
+| **[OnoY](https://github.com/Hades-db/OnoY)** | Utility bills, meter readings, cards and wallets in one Android app. Data stays on the phone<br><sub>Flutter</sub> |
 
-<div align="center">
-  
-## 🛠️ Domains & Tech Stack
+**Zakup.KG** and **ZSklad** started as my idea. I'm the main founder, and I'm building them with a friend. Next step: bringing them to a wide audience.
 
-</div>
+## 🤖 Bots & Tools
 
-### 🚀 Business & Product
-* **Learning & Applying:** Product Analytics, CustDev, MVP Launch, No-Code Idea Validation
+| Project | What it does |
+| :--- | :--- |
+| **[Server-Warden](https://github.com/Hades-db/Server-Warden)** | Watches Docker containers and open ports, sends alerts to Telegram<br><sub>aiogram, Docker, psutil</sub> |
+| **[Downloader-Bot](https://github.com/Hades-db/Downloader-Bot)** | Turns a link into a video, audio file or photo right in the chat<br><sub>aiogram, yt-dlp, SQLAlchemy</sub> |
+| **[Teacher-Bot](https://github.com/Hades-db/Teacher-Bot)** | AI tutor that teaches programming and reviews your code<br><sub>aiogram, Gemini API</sub> |
+| **[Admin-Bot](https://github.com/Hades-db/Admin-Bot)** | Moderates groups: welcome questions, anti-spam, warnings, mutes and bans<br><sub>aiogram, SQLAlchemy</sub> |
+| **[IP-Conversion](https://github.com/Hades-db/IP-Conversion)** | Calculates subnets and VLSM for Cisco Packet Tracer, writes ready-to-paste IOS commands<br><sub>Python</sub> |
 
-### 🎨 Design & UX/UI
-* **In Progress:** Building Responsive Design Systems, UX Research, MVP Prototyping
+## 🛠️ Tech Stack
 
-### 🔌 Automation (n8n)
-* **Learning & Applying:** API Integration, Workflow Automation, AI Agents
+![Python](https://img.shields.io/badge/Python-2b446c?style=for-the-badge&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-2b446c?style=for-the-badge&logo=dart&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-2b446c?style=for-the-badge&logo=javascript&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-2b446c?style=for-the-badge&logo=flutter&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-2b446c?style=for-the-badge&logo=fastapi&logoColor=white)
+![aiogram](https://img.shields.io/badge/aiogram-2b446c?style=for-the-badge&logo=telegram&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2b446c?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![PocketBase](https://img.shields.io/badge/PocketBase-2b446c?style=for-the-badge&logo=pocketbase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2b446c?style=for-the-badge&logo=docker&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-2b446c?style=for-the-badge&logo=n8n&logoColor=white)
 
-### 💻 Development
-* **In Progress:** Frontend Development, Backend Development, Application Logic, Database Management
+My n8n workflows are personal, so you won't find them here.
 
-<div align="center">
-  
+**Learning now:** UX research, design systems, product analytics, customer interviews.
+
 ## 📫 Let's Connect!
 
-</div>
-
-<p align="center"><a href="https://t.me/God_Hades_db" target="_blank"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a></p>
+<a href="https://t.me/God_Hades_db"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"></a>
