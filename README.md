@@ -4,7 +4,9 @@
 
 # Hi there! I'm Hades 👋
 
-I design interfaces, write the code behind them and automate the routine with n8n. Most of my products are made for people and shops in Kyrgyzstan. **I build in public:** I learn something new and put it straight into a real project.
+I'm an entrepreneur from Kyrgyzstan with a programming background. These days I'm a vibe coder: AI writes much of the code, and my own experience helps me decide what to build and spot what's wrong. I also design interfaces and automate the routine with n8n.
+
+Most of my products are made for local people and shops. **I build in public:** I learn something new and put it straight into a real project.
 
 ## 🚀 Products
 
