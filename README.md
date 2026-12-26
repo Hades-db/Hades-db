@@ -15,7 +15,7 @@ Most of my products are made for local people and shops. **I build in public:** 
 | **[Zakup.KG](https://github.com/Zakup-KG/Zakup.KG)** | Shops order goods from suppliers: catalog, orders, delivery, deferred payment. [See the mockups](https://zakup-kg.github.io/Zakup.KG/)<br><sub>Flutter, PocketBase, JavaScript</sub> |
 | **[ZSklad](https://github.com/Zakup-KG/ZSklad)** | Stock and checkout for shops, connected to Zakup.KG. [Try the demo](https://zakup-kg.github.io/ZSklad/demo/)<br><sub>PocketBase, JavaScript</sub> |
 | **[Bereke](https://github.com/Hades-db/Bereke)** | Smartphone installments: catalog, ID check, scoring, payment schedule. [Try the demo](https://hades-db.github.io/Bereke/)<br><sub>FastAPI, SQLAlchemy, JavaScript</sub> |
-| **[OnoY](https://github.com/Hades-db/OnoY)** | Utility bills, meter readings, cards and wallets in one Android app. Data stays on the phone<br><sub>Flutter</sub> |
+| **[OnoY](https://github.com/Hades-db/OnoY)** | Utility bills, taxes, meter readings, cards and wallets in one Android app. Data stays on the phone<br><sub>Flutter</sub> |
 
 **Zakup.KG** and **ZSklad** started as my idea. I'm the main founder, and I'm building them with a friend. Next step: bringing them to a wide audience.
 
