@@ -8,21 +8,21 @@ I'm an entrepreneur from Kyrgyzstan with a programming background. These days I'
 
 Most of my products are made for local people and shops. **I build in public:** I learn something new and put it straight into a real project.
 
-## 🚀 Products
+## 💼 Commercial Projects
 
 | Project | What it does |
 | :--- | :--- |
 | **[Zakup.KG](https://github.com/Zakup-KG/Zakup.KG)** | Shops order goods from suppliers: catalog, orders, delivery, deferred payment. [See the mockups](https://zakup-kg.github.io/Zakup.KG/)<br><sub>Flutter, PocketBase, JavaScript</sub> |
 | **[ZSklad](https://github.com/Zakup-KG/ZSklad)** | Stock and checkout for shops, connected to Zakup.KG. [Try the demo](https://zakup-kg.github.io/ZSklad/demo/)<br><sub>PocketBase, JavaScript</sub> |
 | **[Bereke](https://github.com/Hades-db/Bereke)** | Smartphone installments: catalog, ID check, scoring, payment schedule<br><sub>FastAPI, SQLAlchemy, JavaScript</sub> |
-| **[OnoY](https://github.com/Hades-db/OnoY)** | Utility bills, taxes, meter readings, cards and wallets in one Android app. Data stays on the phone<br><sub>Flutter</sub> |
 
-**Zakup.KG** and **ZSklad** started as my idea. I'm the main founder, and I'm building them with a friend. Next step: bringing them to a wide audience.
+**Zakup.KG** and **ZSklad** live in the [Zakup-KG](https://github.com/Zakup-KG) organization. They started as my idea: I'm the main founder, and I'm building them with a friend. Next step: bringing them to a wide audience.
 
-## 🤖 Bots & Tools
+## 🐾 Personal Projects
 
 | Project | What it does |
 | :--- | :--- |
+| **[OnoY](https://github.com/Hades-db/OnoY)** | Utility bills, taxes, meter readings, cards and wallets in one Android app. Data stays on the phone<br><sub>Flutter</sub> |
 | **[Server-Warden](https://github.com/Hades-db/Server-Warden)** | Watches Docker containers and open ports, sends alerts to Telegram<br><sub>aiogram, Docker, psutil</sub> |
 | **[Downloader-Bot](https://github.com/Hades-db/Downloader-Bot)** | Turns a link into a video, audio file or photo right in the chat<br><sub>aiogram, yt-dlp, SQLAlchemy</sub> |
 | **[Teacher-Bot](https://github.com/Hades-db/Teacher-Bot)** | AI tutor that teaches programming and reviews your code<br><sub>aiogram, Gemini API</sub> |
