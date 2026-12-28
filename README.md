@@ -46,9 +46,9 @@ My n8n workflows are personal, so you won't find them here.
 
 **Learning now:** UX research, design systems, product analytics, customer interviews.
 
-<p align="center">
+<div align="center">
 ## 📫 Let's Connect!
-</p> 
+</div> 
 
 <p align="center">
 <a href="https://hades-db.github.io/Hades-Card/"><img alt="Website" src="https://img.shields.io/badge/Website-2b446c?style=for-the-badge"></a>
