@@ -23,6 +23,7 @@ Most of my products are made for local people and shops. **I build in public:** 
 
 | Project | What it does |
 | :--- | :--- |
+| **[Kontora](https://github.com/Hades-db/Kontora)** | AI employees that work with files on your Windows PC and change nothing without your OK. [Download](https://github.com/Hades-db/Kontora/releases/latest)<br><sub>Electron, JavaScript</sub> |
 | **[Server-Warden](https://github.com/Hades-db/Server-Warden)** | Watches Docker containers and open ports, sends alerts to Telegram<br><sub>aiogram, Docker, psutil</sub> |
 | **[Downloader-Bot](https://github.com/Hades-db/Downloader-Bot)** | Turns a link into a video, audio file or photo right in the chat<br><sub>aiogram, yt-dlp, SQLAlchemy</sub> |
 | **[Teacher-Bot](https://github.com/Hades-db/Teacher-Bot)** | AI tutor that teaches programming and reviews your code<br><sub>aiogram, Gemini API</sub> |
